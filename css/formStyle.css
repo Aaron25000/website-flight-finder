@@ -1,0 +1,27 @@
+
+  
+form {
+    padding: 20px;
+    padding-left: 50px;
+    text-align: left;
+}
+
+input {
+    border: 2px solid blueviolet;
+    border-radius: 4px;
+}
+
+input[type=name] {
+    width: 100%;
+    padding: 12px 20px;
+    margin: 8px 0;
+    box-sizing: border-box;
+}
+input[type=submit] {
+        background-color: blueviolet;
+        color: white;
+}
+
+textarea {
+    width: 50%;
+}

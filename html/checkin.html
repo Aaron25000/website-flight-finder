@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Flight Finder</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-T3c6CoIi6uLrA9TneNEoa7RxnatzjcDSCmG1MXxSR1GAsXEV/Dwwykc2MPK8M2HN" crossorigin="anonymous">
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js" integrity="sha384-C6RzsynM9kWDrMNeT87bh95OGNyZPhcTNXj1NW7RuBCsyN/o0jlpcV8Qyq46cDfL" crossorigin="anonymous"></script>
+    <link rel="stylesheet" href="../css/style.css">
+</head>
+<body>
+    <header>
+        <nav class="navbar navbar-expand-lg">
+            <div class="container-fluid">
+                <a class="nav-item" href="../index.html">Home</a>
+                <a class="nav-item" href="flights.html">Book</a>
+                <a class="nav-item" href="checkin.html">Checkin</a>
+                <a class="nav-item" href="extras.html">Extras</a>
+                <a class="nav-item" href="help.html">Help</a>
+                <button onclick="darkMode()">Darkmode</button>
+                <button onclick="lightMode()">Lightmode</button>
+                <form class="d-flex" role="search">
+                    <input class="form-control me-2" type="search" placeholder="Search" aria-label="Search">
+                    <button class="btn btn-outline-success" type="submit">Search</button>
+                </form>
+            </div>
+        </nav>
+        <div class="header_text">
+            <h1>Get ready to takeoff!!!</h1>
+        </div>
+        
+    </header>
+    <br>
+    <hr>
+    <br>
+    <section>
+        <div class="checkin">
+            <h1 class="center_text">Check in online</h1>
+            <br>
+            <form>
+                <h2>Booking Number</h2>
+                <input type="text" id="0"><br>
+                <h2>Family Name</h2>
+                <input type="text" id="0"><br>
+            </form>
+            <br>
+            <button onclick="checkin()">Submit</button>
+            <h4 id="checkin"></h4>
+        </div>
+        <div id="checkin-summary">
+        </div>
+        <br>
+        <hr>
+        <br>
+        <div class="container">
+            <div class="row">
+                <h1>Prepare</h1>
+            </div>
+            <div class="row">
+                <div class="col">
+                    <img src="../images/suitcase.jpeg" width="300" alt="Picture of a suitcase">
+                    <h2>Bags</h2>
+                    <h5>Carry on bags</h4>
+                    <h5>Checked bags</h4>
+                    <h5>Special items</h4>
+                </div>
+                <div class="col">
+                    <img src="../images/seats.jpg" width="300" alt="Picture of plane seats">
+                    <h2>Seats</h2>
+                    <h5>Seat info</h5>
+                    <h5>Seat options</h5>
+                    <h5>Disability seats</h5>
+                </div>
+                <div class="col">
+                    <img src="../images/cheakin.jpg" width="300" alt="Picture of an airport cheakin">
+                    <h2>Checkin Options</h2>
+                    <h5>Checkin Online</h5>
+                    <h5>Airport</h5>
+                </div>
+            </div>
+        </div>
+        <br>
+        <hr>
+        <br>
+        <div>
+            <h1>Need help?</h1>
+            <p>You can check in online right here or in the Airport.</p>
+        </div>
+    </section>
+    <br>
+    <footer>
+        <p>©2023 Flight Finder</p>
+    </footer>
+    <script src="../javascript/script.js"></script>
+    <script src="../javascript/checkin.js"></script>
+</body>
+</html>
